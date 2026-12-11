@@ -1,29 +1,21 @@
-# Ripple
+# <project>
 
-A very simple period tracker. Log a period by dragging across days in a calendar. Ripple predicts the next period, the ovulation window and the luteal phase. It sends two reminders only. The owner can share the phase wheel with a partner.
+<What it is, in one sentence.>
 
-This repository holds the design. There is no app code yet.
+## Develop
 
-## Contents
+```
+nix develop      # dev shell
+nix fmt          # format
+nix flake check  # run checks
+```
 
-| Path | What it is |
-| --- | --- |
-| `design/*.dc.html` | One file per screen or board (35 in all) |
-| `design/canvas.json` | Board layout and the notes under each screen (backend, rules) |
-| `CLAUDE.md` | Working rules for Claude Code |
+## Use this template
 
-## Screens
-
-- **Onboarding:** S1 splash, S2 welcome, S3 usual lengths, S4 last period, S5 allow reminders.
-- **Home and its states:** S6 home (the interactive file is `Main.dc.html`), S6a to S6e, S7 day selected, S7b drag, S8 remove, S8b undo.
-- **Settings and reminders:** S9 settings, S9b and S9c sign-in, S9d enter code, S10 history, S11 and S12 reminders.
-- **Partner sharing:** S13 to S16 for the owner, P1 to P5 for the partner.
-- **Reference:** style guide, user journey, logo options.
-
-## How to view
-
-The files are design components for the design canvas. Open the live canvas: https://claude.ai/artifact/19khFcXXgdnrjDxTCzWT35. The files here are an export and do not run on their own.
-
-## Workflow
-
-Design on the canvas, then re-export into `design/`. See `CLAUDE.md` for commit rules.
+1. Replace `<project>` in `README.md`, `CLAUDE.md` and `flake.nix`, and the one-line summary in `README.md` and `CLAUDE.md`.
+2. Delete the template note at the top of `CLAUDE.md`.
+3. Run `/agents:setup-skills` and choose the issue tracker.
+4. Add tools to `packages` in `flake.nix`.
+5. Run `nix flake update` to get a new `flake.lock`.
+6. Fill in `Conventions` and `Gotchas` in `CLAUDE.md`.
+7. If the repo is public, choose a license.
