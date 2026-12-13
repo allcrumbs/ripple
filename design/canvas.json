@@ -1,0 +1,660 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "History.dc.html": {
+   "h": 844,
+   "title": "S10 History",
+   "w": 390,
+   "x": 1410,
+   "y": 3500
+  },
+  "HomeDrag.dc.html": {
+   "h": 844,
+   "title": "S7b Drag to log",
+   "w": 390,
+   "x": 0,
+   "y": 3500
+  },
+  "HomeEmpty.dc.html": {
+   "h": 844,
+   "title": "S6a Home, first use",
+   "w": 390,
+   "x": 470,
+   "y": 1750
+  },
+  "HomeFirstLog.dc.html": {
+   "h": 844,
+   "title": "S6b First log: drag",
+   "w": 390,
+   "x": 2820,
+   "y": 1750
+  },
+  "HomeFirstSaved.dc.html": {
+   "h": 844,
+   "title": "S6b First log: saved",
+   "w": 390,
+   "x": 3290,
+   "y": 1750
+  },
+  "HomeLate.dc.html": {
+   "h": 844,
+   "title": "S6d Period late",
+   "w": 390,
+   "x": 1410,
+   "y": 1750
+  },
+  "HomeProgress.dc.html": {
+   "h": 844,
+   "title": "S6c Period in progress",
+   "w": 390,
+   "x": 940,
+   "y": 1750
+  },
+  "HomeSaved.dc.html": {
+   "h": 844,
+   "title": "S8b Period saved, Undo",
+   "w": 390,
+   "x": 2820,
+   "y": 3500
+  },
+  "HomeSelected.dc.html": {
+   "h": 844,
+   "title": "S7 Day selected",
+   "w": 390,
+   "x": 1880,
+   "y": 1750
+  },
+  "HomeStale.dc.html": {
+   "h": 844,
+   "title": "S6e No period for 10+ days late",
+   "w": 390,
+   "x": 2350,
+   "y": 1750
+  },
+  "Journey.dc.html": {
+   "h": 980,
+   "title": "User journey",
+   "w": 1872,
+   "x": 1320,
+   "y": -3215
+  },
+  "LastPeriod.dc.html": {
+   "h": 844,
+   "title": "S4 Last period",
+   "w": 390,
+   "x": 1410,
+   "y": 0
+  },
+  "Lengths.dc.html": {
+   "h": 844,
+   "title": "S3 Usual lengths",
+   "w": 390,
+   "x": 940,
+   "y": 0
+  },
+  "Logos.dc.html": {
+   "h": 740,
+   "title": "Logo options",
+   "w": 1240,
+   "x": 1320,
+   "y": -2100
+  },
+  "Main.dc.html": {
+   "h": 844,
+   "is_interactive": true,
+   "title": "S6 Home (interactive)",
+   "w": 390,
+   "x": 0,
+   "y": 1750
+  },
+  "NotifLate.dc.html": {
+   "h": 844,
+   "title": "S12 Reminder: late",
+   "w": 390,
+   "x": 2350,
+   "y": 3500
+  },
+  "NotifPermission.dc.html": {
+   "h": 844,
+   "title": "S5 Allow reminders (sheet after first log)",
+   "w": 390,
+   "x": 1880,
+   "y": 0
+  },
+  "NotifTomorrow.dc.html": {
+   "h": 844,
+   "title": "S11 Reminder: tomorrow",
+   "w": 390,
+   "x": 1880,
+   "y": 3500
+  },
+  "PartnerAccept.dc.html": {
+   "h": 844,
+   "title": "P1 Partner: accept invite",
+   "w": 390,
+   "x": 1880,
+   "y": 5400
+  },
+  "PartnerHome.dc.html": {
+   "h": 844,
+   "title": "P2 Partner: home",
+   "w": 390,
+   "x": 2350,
+   "y": 5400
+  },
+  "PartnerIntro.dc.html": {
+   "h": 844,
+   "title": "S13 Partner",
+   "w": 390,
+   "x": 0,
+   "y": 5400
+  },
+  "PartnerInvite.dc.html": {
+   "h": 844,
+   "title": "S14 Invite partner",
+   "w": 390,
+   "x": 470,
+   "y": 5400
+  },
+  "PartnerManage.dc.html": {
+   "h": 844,
+   "title": "S15 Partner connected",
+   "w": 390,
+   "x": 940,
+   "y": 5400
+  },
+  "PartnerNotifLuteal.dc.html": {
+   "h": 844,
+   "title": "P4 Reminder: luteal phase",
+   "w": 390,
+   "x": 3290,
+   "y": 5400
+  },
+  "PartnerNotifPeriod.dc.html": {
+   "h": 844,
+   "title": "P5 Reminder: period",
+   "w": 390,
+   "x": 3760,
+   "y": 5400
+  },
+  "PartnerReminders.dc.html": {
+   "h": 844,
+   "title": "P3 Partner: settings",
+   "w": 390,
+   "x": 2820,
+   "y": 5400
+  },
+  "PartnerRemove.dc.html": {
+   "h": 844,
+   "title": "S16 Remove partner",
+   "w": 390,
+   "x": 1410,
+   "y": 5400
+  },
+  "RemoveConfirm.dc.html": {
+   "h": 844,
+   "title": "S8 Remove period",
+   "w": 390,
+   "x": 470,
+   "y": 3500
+  },
+  "Settings.dc.html": {
+   "h": 844,
+   "title": "S9 Settings",
+   "w": 390,
+   "x": 940,
+   "y": 3500
+  },
+  "SettingsLoginApple.dc.html": {
+   "h": 844,
+   "title": "S9b Sign in: Apple or Google",
+   "w": 390,
+   "x": 3290,
+   "y": 3500
+  },
+  "SettingsLoginCreate.dc.html": {
+   "h": 844,
+   "title": "S9d Sign in: enter code",
+   "w": 390,
+   "x": 4230,
+   "y": 3500
+  },
+  "SettingsLoginEmail.dc.html": {
+   "h": 844,
+   "title": "S9c Sign in: email",
+   "w": 390,
+   "x": 3760,
+   "y": 3500
+  },
+  "Splash.dc.html": {
+   "h": 844,
+   "title": "S1 Splash",
+   "w": 390,
+   "x": 0,
+   "y": 0
+  },
+  "StyleGuide.dc.html": {
+   "h": 2450,
+   "title": "Style guide",
+   "w": 1240,
+   "x": 0,
+   "y": -3215
+  },
+  "Welcome.dc.html": {
+   "h": 844,
+   "title": "S2 Welcome",
+   "w": 390,
+   "x": 470,
+   "y": 0
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-11T12:00:00Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "canvas"
+ },
+ "noteOrder": [
+  "title_0",
+  "n_Splash",
+  "n_Welcome",
+  "n_NotifPermission",
+  "title_1750",
+  "n_Main",
+  "n_HomeEmpty",
+  "n_HomeProgress",
+  "n_HomeLate",
+  "n_HomeSelected",
+  "title_3500",
+  "n_HomeDrag",
+  "n_RemoveConfirm",
+  "n_Settings",
+  "n_History",
+  "n_NotifTomorrow",
+  "n_NotifLate",
+  "title_d",
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "n_Lengths",
+  "n_LastPeriod",
+  "n_HomeStale",
+  "n_HomeSaved",
+  "n_HomeFirstLog",
+  "n_SettingsLoginApple",
+  "n_SettingsLoginEmail",
+  "n_LoginCompare",
+  "n_SettingsLoginCreate",
+  "n_HomeFirstSaved",
+  "title_partner",
+  "n_PartnerIntro",
+  "n_PartnerInvite",
+  "n_PartnerManage",
+  "n_PartnerRemove",
+  "n_PartnerAccept",
+  "n_PartnerHome",
+  "n_PartnerReminders",
+  "n_PartnerNotifLuteal",
+  "n_PartnerNotifPeriod",
+  "n_PartnerOverview",
+  "n_Logos"
+ ],
+ "notes": {
+  "g1": {
+   "fill": "purple",
+   "text": "DATA MODEL (local SQLite, same shape in the encrypted backup)\n• user: id, created_at, tz, onboarded, sync_enabled\n• period: id, start_date, end_date, auto_end, deleted_at, created_at, updated_at. end ≥ start. Periods never overlap (merge on write).\n• settings: period_len, period_len_source, cycle_len, cycle_len_source, notif_tomorrow, notif_late, notif_details, notif_asked\n• push_token (server, only if sync is on): user_id, token, platform, tz\nDates are local calendar dates, so travel never moves a period.",
+   "w": 440,
+   "x": 1320,
+   "y": -3598
+  },
+  "g2": {
+   "fill": "purple",
+   "text": "PREDICTION\n1. cycle = start gap between periods. Ignore gaps outside 15–60 days.\n2. Use the last 6. With 3+, drop values more than 8 days from the median. cycle_len = round(mean).\n3. Under 2 cycles: use settings values, label “Estimate”.\n4. period_len = mean of the last 6 finished periods, 2–10.\n5. next_start = last_start + cycle_len.\n6. likely ovulation = next_start − 14. Show a 3-day window: that day ± 1 (“Ovulation window”). Luteal (“second half”) = window end + 1 to next_start − 1.\n7. Late: dates stay fixed until the user logs. No ovulation or luteal dates ahead while late. After 10 days late stop counting and predicting (S6e).\n8. Show the next 3 cycles, fading. Past ovulation days stay outlined, never solid.\n9. Wording: “ovulation window (estimate)”, “likely ovulation window”. Use “Before ovulation”, not “Follicular”.\nIrregular (range over 9 days): say “about” and mark a 3-day window.",
+   "w": 440,
+   "x": 1800,
+   "y": -3740
+  },
+  "g3": {
+   "fill": "purple",
+   "text": "REMINDERS (local, no push server)\n• N1 at 09:00 on next_start − 1. N2 at 09:00 on next_start + 3.\n• Exactly one of each. No repeats.\n• Reschedule on: any period create, edit, delete or undo; lengths or switches change; app launch and foreground; time zone change; Clear all (cancel both).\n• Wall-clock trigger, so time zones follow the device.\n• Android: inexact delivery, re-schedule after boot.\n• Text is neutral by default (S11, S12). Show details switches to the health wording.\n• Permission is asked once, after the first logged period (S5).\n• Permission denied: no scheduling, S9 shows a hint.",
+   "w": 440,
+   "x": 2270,
+   "y": -3618
+  },
+  "g4": {
+   "fill": "purple",
+   "text": "PRIVACY AND SYNC\n• Local-first. Works offline and with no account. DB encrypted at rest.\n• Optional backup: one encrypted blob. The key lives in the keychain of the phone (see S9d for the email case).\n  POST /v1/auth/oauth · POST /v1/auth/email/start · POST /v1/auth/email/verify · PUT /v1/backup · GET /v1/backup · POST /v1/push-token · GET /v1/export · DELETE /v1/account\n• No ads, no third-party analytics, no advertising IDs.\n• Health data = GDPR special category. Explicit consent (S2, Agree and start; S5 for reminders). Export and delete in Settings.\n• Reminder text has no health detail unless the user turns on Show details.",
+   "w": 440,
+   "x": 2740,
+   "y": -3618
+  },
+  "n_History": {
+   "fill": "blue",
+   "text": "S10 HISTORY\nA plain list. No charts. It shows why predictions are what they are.\n\nBACKEND\n• Read periods, newest first.\n• Cycle length = start − previous start. Show “-” if outside 15–60 days.\n• Averages use the same rules as the prediction (last 6 valid cycles).\n• Tap a row → small sheet: Edit dates, Remove (S8).",
+   "w": 390,
+   "x": 1410,
+   "y": 4384
+  },
+  "n_HomeDrag": {
+   "fill": "blue",
+   "text": "S7b DRAG TO LOG\nDrag over days. The range lights up live. Save or Cancel at the bottom. Dragging inside an existing period replaces its dates and can shorten it.\n\nBACKEND\n• Max 14 days. At the cap the card says “A period can last up to 14 days.”\n• No future days. The card says “Future days cannot be logged.”\n• Overlap or gap ≤ 1 day with an existing period → merge into one. End is never after today.\n• Gap of 2–5 days → ask “Is this the same period?” (full app; the prototype only merges overlaps and touching days).\n• Save writes one period row with auto_end = false, shows “Period saved” with Undo (S8b), triggers the reschedule.",
+   "w": 390,
+   "x": 0,
+   "y": 4384
+  },
+  "n_HomeEmpty": {
+   "fill": "blue",
+   "text": "S6a FIRST USE\nShown when there are 0 periods (user skipped S4). One text everywhere: “Log your first period. You get an estimate after the first one, and it gets better after two.”\n\nBACKEND\n• No prediction. The caption about dragging is visible.\n• With 1 period (or default lengths) predict from settings.period_len and cycle_len, and add “Estimate” to the phase line.\n• No notifications are scheduled until a prediction exists.\n• Drag over the days of the last period → S6b.",
+   "w": 390,
+   "x": 470,
+   "y": 2634
+  },
+  "n_HomeFirstLog": {
+   "fill": "blue",
+   "text": "S6b FIRST LOG (from S6a)\nThe user touches and drags across the days of their last period. The range lights up and a card shows the dates and the number of days. Save or Cancel at the bottom. The other way: tap “Period started today”.\n\nBACKEND\n• Same rules as S7b: max 14 days, no future days.\n• Save writes the first period row (auto_end = false) and shows “Period saved” with Undo (S8b).\n• After the first save the app has one period: predictions use settings.period_len and cycle_len, with “Estimate” in the phase line.\n• The reminder permission sheet (S5) is shown now, once.",
+   "w": 390,
+   "x": 2820,
+   "y": 2634
+  },
+  "n_HomeFirstSaved": {
+   "fill": "blue",
+   "text": "S6b FIRST LOG: SAVED (after the drag)\nThe days of the first period are solid. “Period saved” with Undo shows for 10 seconds. The hero says “Estimate” because there is one period only. The calendar already shows the expected ovulation window and second half for this estimate.\n\nBACKEND\n• Save wrote one period row: 8–11 Dec, auto_end = false.\n• Prediction with 1 period: cycle_len and period_len from settings (28 and 5 unless the user set them). “Estimate” stays until 2 cycles exist.\n• Reminders N1 and N2 are scheduled now. The permission sheet (S5) shows after this screen.",
+   "w": 390,
+   "x": 3290,
+   "y": 2634
+  },
+  "n_HomeLate": {
+   "fill": "blue",
+   "text": "S6d LATE\nHero turns amber and counts days late. Label is “Late” everywhere. Never red. While late the hero shows “Ovulation and luteal dates return when you log.” and the calendar shows no ovulation or luteal days ahead.\n\nBACKEND\n• Late when today > next_start and no period is logged after the last one.\n• Dates do not slide forward each day. They change only when the user logs.\n• Buttons: “Started earlier” (pick a past day) and “Period started today”.\n• Reminder N2 fires on next_start + 3. Logging a period cancels N2 and recomputes.\n• After 10 days late see S6e.",
+   "w": 390,
+   "x": 1410,
+   "y": 2634
+  },
+  "n_HomeProgress": {
+   "fill": "blue",
+   "text": "S6c PERIOD IN PROGRESS\nHero reads “Day 3 of your period”. The phase is a plain line, not a pill. The dashed days are the auto-end tail.\n\nBACKEND\n• Auto-end: end = start + period_len − 1, auto_end = true.\n• “Period ended today”: end = today, auto_end = false.\n• Edit dates (S7) or a drag inside the period replaces its dates, so it can shorten.\n• Real lengths feed the average once corrected.",
+   "w": 390,
+   "x": 940,
+   "y": 2634
+  },
+  "n_HomeSaved": {
+   "fill": "blue",
+   "text": "S8b PERIOD SAVED, UNDO\nAfter Save, Remove, “Period ended today” or “Still going”, a snackbar shows for 10 seconds with Undo. Here a period was saved a day ago, so the button reads “Still going”.\n\nBACKEND\n• Keep the previous rows in memory for 10 s. Undo restores them and reschedules.\n• “Still going” sets end = today. Nothing is written for future days.\n• Snackbar has role=status, so screen readers announce it.",
+   "w": 390,
+   "x": 2820,
+   "y": 4384
+  },
+  "n_HomeSelected": {
+   "fill": "blue",
+   "text": "S7 DAY SELECTED\nTap a day: date, what it is, one action. The card is pinned above the button so it is always visible. Days in the window read “Likely ovulation window”.\n\nBACKEND\n• Status comes from the same prediction run. No extra call.\n• Start period here → createPeriod(start = day, end = day + period_len − 1, auto_end = true). Past or today only. A merge never ends after today.\n• Period day: Edit dates (puts the period in S7b with its dates, drag again to change) and Remove (opens S8).\n• Local functions: createPeriod, updatePeriod, deletePeriod.",
+   "w": 390,
+   "x": 1880,
+   "y": 2634
+  },
+  "n_HomeStale": {
+   "fill": "blue",
+   "text": "S6e NO PERIOD FOR A LONG TIME\nMore than 10 days late. The hero stops counting: “No period logged since 8 Nov”, one line “If this is not usual for you, a doctor or nurse can help.” Calm pink, not amber. No predictions on the calendar.\n\nBACKEND\n• State when today − next_start > 10. Computed on every read.\n• No new reminder. N2 was sent once on next_start + 3.\n• Same two buttons as S6d. Logging a period returns to the normal state.",
+   "w": 390,
+   "x": 2350,
+   "y": 2634
+  },
+  "n_LastPeriod": {
+   "fill": "blue",
+   "text": "S4 LAST PERIOD\nDate picker, past 12 months only. Last step.\n\nBACKEND\n• Done writes period {start_date, end_date = min(start + period_len − 1, today), auto_end = true}. period_len was set in S3.\n• Validation: start ≤ today, ≥ today − 365.\n• “I don’t remember” and “not tracking now” write nothing. Home opens in the first-use state (S6a).\n• Dates are local calendar dates, never UTC instants.\n• Then Home opens. After the first logged period, the reminder sheet (S5) shows once.",
+   "w": 390,
+   "x": 1410,
+   "y": 884
+  },
+  "n_Lengths": {
+   "fill": "blue",
+   "text": "S3 USUAL LENGTHS\nFirst, so S4 can use the period length. Period 2–10 days (default 5). Cycle 20–60 days (default 28). “I don’t know” is an underlined link in each card.\n\nBACKEND\n• Writes settings.period_len, cycle_len.\n• *_source = user, or default if “I don’t know”.\n• Used until 2+ real cycles exist. After that the history wins (algorithm note).\n• Onboarding is two steps: S3, then S4. Two step dots.",
+   "w": 390,
+   "x": 940,
+   "y": 884
+  },
+  "n_LoginCompare": {
+   "fill": "purple",
+   "text": "LOGIN OPTIONS: HOW TO CHOOSE\nSettings → “Account and backup” opens one sheet. Login is optional: the app works without it, and without login there is no backup.\n\nA Apple or Google (S9b): easiest. A third party is involved.\nB Email code (S9c, S9d): works on any phone. Stores an email. No password to set or forget.\n\nSuggested: offer both in the same sheet.\n\nSame for both: local-first, one encrypted blob (PUT/GET /v1/backup), sign out keeps local data, delete account wipes the server copy (DELETE /v1/account).",
+   "w": 440,
+   "x": 4700,
+   "y": 3500
+  },
+  "n_Logos": {
+   "fill": "purple",
+   "text": "LOGO: CHOSEN\nOption 5, the water circle: a white round pool with two waves, on Ripple pink. Used on the splash (S1), welcome (S2) and all four reminder screens. The other five options stay on this board for reference.\n\nBefore build: check the one-colour version (pink on white) and the 28 px size. At 28 px the waves should read as two lines.",
+   "w": 440,
+   "x": 1320,
+   "y": -1300
+  },
+  "n_Main": {
+   "fill": "blue",
+   "text": "S6 HOME (this one works: drag days, tap days, use the buttons)\nHero: the current phase in large type (“You are in Before ovulation”), days until the next period, and a wheel of the whole cycle (period, before ovulation, ovulation window, luteal phase) with a dot for today. The current phase is strong, the others are faded. The wheel sits above the calendar. Day number is in the middle. Month calendar. One bottom button. Caption “Touch and drag across days to log a period” stays until the first drag.\n\nBACKEND\n• Read non-deleted periods and settings. Predict locally (algorithm note).\n• Bottom button by state:\n – Not in a period: “Period started today” → create {start = today, end = start + period_len − 1, auto_end = true}.\n – Auto end still ahead: “Period ended today” → end = today, auto_end = false.\n – Last period ended 1–2 days ago: “Still going” → end = today only. It never extends into the future.\n – Late: “Started earlier” (pick a past day) beside “Period started today”.\n• A merge never moves end past today unless auto_end.\n• Tap a day: a card above the button (never below the fold). On a period day: Edit dates, Remove.\n• Every write triggers the reschedule. The calendar shows 3 cycles.\n• Settings is a sheet here, same content as S9.",
+   "w": 390,
+   "x": 0,
+   "y": 2634
+  },
+  "n_NotifLate": {
+   "fill": "blue",
+   "text": "S12 REMINDER: PERIOD LATE\nDefault text, no health detail: “Ripple” / “A check-in is due.” With Show details on: “Your period is 3 days late. Tap to log it if it has started.”\n\nBACKEND\n• Example: next_start = Mon 28 Dec. N2 fires 09:00 local time on Thu 31 Dec (next_start + 3).\n• Sent once. No repeats. Never fires after S6e.\n• Cancel it when a period is logged on or before that day.\n• Tap opens S6 with the Period started today button ready.",
+   "w": 390,
+   "x": 2350,
+   "y": 4384
+  },
+  "n_NotifPermission": {
+   "fill": "blue",
+   "text": "S5 ALLOW REMINDERS (sheet)\nNot in onboarding. A small sheet over the blurred Home (backdrop blur 6 px plus dim). It shows once, right after the first period is logged by any route: S4, drag or button.\n\nBACKEND\n• Allow → request OS permission, write notif_tomorrow = true, notif_late = true, then schedule both locally.\n• Not now → both false. Do not ask again: write settings.notif_asked = true. S9 has the switches.\n• OS denies → store both as off. S9 shows “Open system settings”.\n• Local notifications only. No push server.",
+   "w": 390,
+   "x": 1880,
+   "y": 884
+  },
+  "n_NotifTomorrow": {
+   "fill": "blue",
+   "text": "S11 REMINDER: PERIOD TOMORROW\nDefault text, no health detail: “Ripple” / “Time to check in.” With Show details on: “Your period is expected tomorrow.”\n\nBACKEND\n• Example: next_start = Mon 28 Dec. N1 fires 09:00 local time on Sun 27 Dec.\n• Skip if that time has passed.\n• Cancel and reschedule when a period is logged early.\n• Local scheduled notification. Wall-clock trigger, so travel across time zones just works.\n• Tap opens S6.",
+   "w": 390,
+   "x": 1880,
+   "y": 4384
+  },
+  "n_PartnerAccept": {
+   "fill": "pink",
+   "text": "P1 PARTNER: ACCEPT INVITE (partner side, separate view)\nThe partner opens the link. They see who invited them and what they will get. One tap on Accept. No sign-in needed. “Sign in instead” is optional.\n\nBACKEND\n• GET /v1/partner/invites/{token} → {ownerName, expired}. No auth needed. Never returns anything else.\n• Accept without sign-in: the app makes a guest partner account on the phone and stores its token in the keychain. The token is the only key to the link.\n• “Sign in instead” (Apple, Google or email code, as S9b–S9d) attaches the guest account to a login. Without it, a lost or reset phone needs a new invite from Sam.\n• POST /v1/partner/invites/{token}/accept {deviceId, pushToken} → {partnerToken}. Sets partner_user_id, status = active.\n• Expired or used token → screen “This invite is no longer valid. Ask Sam for a new one.”\n• Asks for notification permission after accept.",
+   "w": 390,
+   "x": 1880,
+   "y": 6284
+  },
+  "n_PartnerHome": {
+   "fill": "pink",
+   "text": "P2 PARTNER: HOME\nOne circle: the four phases around the ring, today as a dot. In the centre: phase and day. A line says what the phase means and about how many days until the period. Legend below.\n\nBACKEND\n• GET /v1/partner/shared → {ownerName, cycleStart, cycleLen, periodLen, updatedAt, paused}.\n• The phone computes the phase: cycle day = today − cycleStart + 1 (wrap after cycleLen). Period 1..periodLen. Ovulation window cycleLen−14..cycleLen−12. Luteal after that.\n• Always labelled as an estimate.\n• updatedAt older than 45 days → “Not updated for a while.” Paused → “Sam paused sharing.” Removed → “Sam stopped sharing.”\n• Pull to refresh; also refreshes on open.",
+   "w": 390,
+   "x": 2350,
+   "y": 6284
+  },
+  "n_PartnerIntro": {
+   "fill": "blue",
+   "text": "S13 PARTNER (Settings → Partner)\nOwner side. Explains what the partner sees and never sees, then one button.\n\nBACKEND\n• Sharing needs an account, because the partner reads from the server. If the user is signed out, “Invite partner” first opens the sign-in sheet (S9b/S9c).\n• Shared data is three numbers only: cycleStart (date), cycleLen, periodLen. The partner’s phone draws the circle from them. Logged days, history and settings are never sent.\n• PUT /v1/partner/snapshot {cycleStart, cycleLen, periodLen, updatedAt} after every change to the owner’s prediction, only while a partner is connected.\n• One partner per account in v1.",
+   "w": 390,
+   "x": 0,
+   "y": 6284
+  },
+  "n_PartnerInvite": {
+   "fill": "blue",
+   "text": "S14 INVITE PARTNER (sheet)\nShare sheet with a one-time link. Screen behind is blurred.\n\nBACKEND\n• POST /v1/partner/invites → {inviteUrl, expiresAt}. Token is random, 128 bit; only its hash is stored.\n• Single use. Expires after 7 days. A new invite cancels the old one.\n• DELETE /v1/partner/invites/{id} cancels it.\n• Link opens the app store page, then the partner view (P1). Universal link / app link carries the token.\n• Table partner_link {id, owner_id, partner_user_id, token_hash, status invited|active|paused|removed, created_at, expires_at, accepted_at, notif_luteal, notif_period}.",
+   "w": 390,
+   "x": 470,
+   "y": 6284
+  },
+  "n_PartnerManage": {
+   "fill": "blue",
+   "text": "S15 PARTNER CONNECTED\nOwner side. Shows who is connected, which two reminders the partner gets (each can be switched off), and what is shared.\n\nBACKEND\n• GET /v1/partner → {status, partnerName, since, notifLuteal, notifPeriod}.\n• PATCH /v1/partner {notifLuteal?, notifPeriod?, paused?}. Pause keeps the link but stops the snapshot and all reminders. The partner sees “Sam paused sharing”.\n• Remove opens S16.\n• The partner name is what the partner typed at sign-up. No email is shown to the owner.",
+   "w": 390,
+   "x": 940,
+   "y": 6284
+  },
+  "n_PartnerNotifLuteal": {
+   "fill": "pink",
+   "text": "P4 REMINDER: LUTEAL PHASE STARTS\nSent to the partner at 9:00 local time on the first day of the owner’s luteal phase.\n\nBACKEND\n• Server push (APNs / FCM), not local: the partner’s phone may hold old numbers if the owner logs early.\n• Fire date = cycleStart + (cycleLen − 11) − 1 days, at 9:00 in the partner’s time zone (push token carries tz).\n• Job is recomputed whenever the snapshot changes. Skipped if paused, removed, or notifLuteal is off, or if the time has passed.\n• Text names the phase only. Tap opens P2.",
+   "w": 390,
+   "x": 3290,
+   "y": 6284
+  },
+  "n_PartnerNotifPeriod": {
+   "fill": "pink",
+   "text": "P5 REMINDER: PERIOD EXPECTED\nSent to the partner at 9:00 local time on the expected first day of the owner’s period.\n\nBACKEND\n• Fire date = cycleStart + cycleLen days, 9:00 in the partner’s time zone.\n• Sent once per cycle. If the owner logs the period early or the date moves, the job is moved or cancelled.\n• No “late” message to the partner. That stays private to the owner.\n• Text says “expected”. It is an estimate.\n• Tap opens P2.",
+   "w": 390,
+   "x": 3760,
+   "y": 6284
+  },
+  "n_PartnerOverview": {
+   "fill": "purple",
+   "text": "PARTNER SHARING: HOW IT WORKS\nOwner: Settings → Partner → Invite (S13–S16). Partner: opens the link, gets a separate view with the circle and two reminders (P1–P5). The partner view is a different set of screens: no calendar, no logging, no history.\n\nWHAT IS SHARED: cycleStart, cycleLen, periodLen. Nothing else.\nWHO CONTROLS: the owner. Pause or remove at any time. Each reminder can be switched off by the owner (S15) and by the partner (P3).\nCONSENT: the owner chooses to invite, sees what is shared before sending (S13), and the partner accepts (P1).\nPRIVACY: health data under GDPR. Explicit consent from the owner at S13. The server holds the three numbers while a partner is connected, and deletes them on remove, pause-then-delete, or account delete.\nREMINDERS: the owner’s own two reminders are unchanged. Partner reminders are server pushes (P4, P5), so they stay correct when the owner logs early.\nLIMIT: one partner per account in v1.",
+   "w": 440,
+   "x": 4700,
+   "y": 5400
+  },
+  "n_PartnerReminders": {
+   "fill": "pink",
+   "text": "P3 PARTNER: SETTINGS\nTwo reminder switches, the account, and a button to stop seeing the circle.\n\nBACKEND\n• PATCH /v1/partner/prefs {notifLuteal, notifPeriod}.\n• “Stop seeing Sam’s phase” → DELETE /v1/partner/membership. Same effect as S16 from the partner side. The owner sees “Alex left” in S13.\n• Sign out clears the token. The link stays.\n• Partner data stored: email, name, push token, time zone. Delete account removes them and the link.",
+   "w": 390,
+   "x": 2820,
+   "y": 6284
+  },
+  "n_PartnerRemove": {
+   "fill": "blue",
+   "text": "S16 REMOVE PARTNER\nOne alert. Cancel looks like the main button. The screen behind is blurred.\n\nBACKEND\n• DELETE /v1/partner → 204. Sets status = removed, deletes the snapshot, and revokes the partner’s access at once.\n• Cancels the partner’s scheduled reminders (the server job reads the link status).\n• The partner sees “Sam stopped sharing” on next open. No push is sent.\n• The owner can invite again later (new token).\n• If the owner deletes their account, the link is removed the same way.",
+   "w": 390,
+   "x": 1410,
+   "y": 6284
+  },
+  "n_RemoveConfirm": {
+   "fill": "blue",
+   "text": "S8 REMOVE PERIOD\nReached from a period day (S7) or a History row. One alert, the screen behind is blurred. Cancel is the main button. After Remove, an Undo snackbar shows for 10 seconds.\n\nBACKEND\n• Soft delete: set deleted_at.\n• Undo clears deleted_at. The Undo button is 44 px high, in a role=status snackbar.\n• After 10 s the row stays soft-deleted. Purge soft-deleted rows after 30 days.\n• Triggers the reschedule, on remove and on undo.\n• Edit dates is a separate choice on the same card: drag new dates (S7b).",
+   "w": 390,
+   "x": 470,
+   "y": 4384
+  },
+  "n_Settings": {
+   "fill": "blue",
+   "text": "S9 SETTINGS\nFour groups. Two reminder switches and one “Show details” switch. No time picker: reminders are fixed at 9:00. Switch rows are 56 px high with role=switch and aria-checked. Off switch colour #8F7380.\n\nBACKEND\n• Switches write notif_tomorrow / notif_late, then reschedule. Next reminders shown: Sun 27 Dec and Thu 31 Dec.\n• Show details (off by default) writes notif_details. Off: reminder text is neutral (S11, S12). On: reminder text names the period.\n• “Learn from my history” on = lengths from data. Off = user lengths from S3.\n• Export: write JSON, open the OS share sheet.\n• Account and backup: off by default (sync note).\n• Clear all data: confirm dialog first (“Delete all data?”, Cancel is the main button), then delete local rows, cancel all reminders, call DELETE /v1/account if sync was on.\n• Line at the end: “Predictions are estimates. Ripple is not a contraceptive.”\n• “Account and backup” opens the sign-in sheet: Apple or Google (S9b), email (S9c), enter code (S9d).\n• “Partner” opens S13. It needs a signed-in account.",
+   "w": 390,
+   "x": 940,
+   "y": 4384
+  },
+  "n_SettingsLoginApple": {
+   "fill": "blue",
+   "text": "OPTION A: APPLE OR GOOGLE\nFastest. Nothing to remember. Apple or Google learn that the user has a period app, but never see the data.\n\nBACKEND\n• POST /v1/auth/oauth {provider: apple|google, idToken} → {userId, token}.\n• Check the token on the server. Store provider + subject id only. No name, no email.\n• Backup key: made on the phone, kept in the OS keychain (iCloud Keychain or Google backup). The server never sees it.\n• New phone: sign in → GET /v1/backup → decrypt with the keychain key. No keychain key (new phone, no keychain sync) → the backup cannot be opened. Start fresh, or sign in with an email code instead.\n• Sign out: delete the token, keep local data. Delete account: DELETE /v1/account.",
+   "w": 390,
+   "x": 3290,
+   "y": 4384
+  },
+  "n_SettingsLoginCreate": {
+   "fill": "blue",
+   "text": "S9d ENTER CODE\nSix boxes. Confirm signs in. A new email creates the account.\n\nBACKEND\n• POST /v1/auth/email/verify {email, code} → {userId, token, isNew}.\n• Wrong code: “That code is not right.” 5 wrong tries cancel the code.\n• Send a new code repeats S9c. Change email goes back to S9c.\n• One account per email. First backup upload runs after sign-in.\n• Backup key: there is no password to derive one from. The key is made on the phone and kept in the OS keychain (as in S9b). On a new phone, a keychain that does not sync cannot open the old backup. Alternative: the server wraps the key and returns it after a code check. That restores on any phone, but the server could read the backup. Decide before build.",
+   "w": 390,
+   "x": 4230,
+   "y": 4384
+  },
+  "n_SettingsLoginEmail": {
+   "fill": "blue",
+   "text": "S9c EMAIL STEP\nOne email field and Send code. The same step signs in and creates an account. There is no password.\n\nBACKEND\n• POST /v1/auth/email/start {email} → 202. Always 202, so the reply does not reveal whether the email has an account.\n• The server mails a 6-digit code. Valid 10 minutes, 5 tries, 3 sends per hour per email. Only a hash of the code is stored.\n• The server stores the email address only to sign the user in.\n• Opens S9d.",
+   "w": 390,
+   "x": 3760,
+   "y": 4384
+  },
+  "n_Splash": {
+   "fill": "blue",
+   "text": "S1 SPLASH\nShown at most 1 second while the local database opens.\n\nBACKEND\n• No network call.\n• Read settings.onboarded.\n• false → S2. true → S6.\n• Run the reschedule check (see Reminders note) once the DB is open.\n• No dots or progress marks.",
+   "w": 390,
+   "x": 0,
+   "y": 884
+  },
+  "n_Welcome": {
+   "fill": "blue",
+   "text": "S2 WELCOME\nOne promise, one button. “Agree and start” is the consent for health data. The privacy policy is a visible link with a 44 px target. A line says predictions are estimates and Ripple is not a contraceptive.\n\nBACKEND\n• Nothing is stored until the user taps Agree and start.\n• Then record the consent timestamp locally and open S3.\n• No account, no analytics SDK.",
+   "w": 390,
+   "x": 470,
+   "y": 884
+  },
+  "title_0": {
+   "kind": "title1",
+   "maxW": 2270,
+   "text": "Onboarding",
+   "w": 240,
+   "x": 0,
+   "y": -250
+  },
+  "title_1750": {
+   "kind": "title1",
+   "maxW": 2270,
+   "text": "Home and its states",
+   "w": 240,
+   "x": 0,
+   "y": 1500
+  },
+  "title_3500": {
+   "kind": "title1",
+   "maxW": 2740,
+   "text": "Edit, settings and reminders",
+   "w": 240,
+   "x": 0,
+   "y": 3250
+  },
+  "title_d": {
+   "kind": "title1",
+   "maxW": 3192,
+   "text": "Style guide and user journey",
+   "w": 240,
+   "x": 0,
+   "y": -3465
+  },
+  "title_partner": {
+   "kind": "title1",
+   "maxW": 4150,
+   "text": "Partner sharing",
+   "w": 240,
+   "x": 0,
+   "y": 5150
+  }
+ },
+ "order": [
+  "Splash.dc.html",
+  "Welcome.dc.html",
+  "Lengths.dc.html",
+  "LastPeriod.dc.html",
+  "NotifPermission.dc.html",
+  "Main.dc.html",
+  "HomeEmpty.dc.html",
+  "HomeProgress.dc.html",
+  "HomeLate.dc.html",
+  "HomeStale.dc.html",
+  "HomeSelected.dc.html",
+  "HomeDrag.dc.html",
+  "RemoveConfirm.dc.html",
+  "HomeSaved.dc.html",
+  "Settings.dc.html",
+  "History.dc.html",
+  "NotifTomorrow.dc.html",
+  "NotifLate.dc.html",
+  "StyleGuide.dc.html",
+  "Journey.dc.html",
+  "HomeFirstLog.dc.html",
+  "SettingsLoginApple.dc.html",
+  "SettingsLoginEmail.dc.html",
+  "SettingsLoginCreate.dc.html",
+  "HomeFirstSaved.dc.html",
+  "PartnerIntro.dc.html",
+  "PartnerInvite.dc.html",
+  "PartnerManage.dc.html",
+  "PartnerRemove.dc.html",
+  "PartnerAccept.dc.html",
+  "PartnerHome.dc.html",
+  "PartnerReminders.dc.html",
+  "PartnerNotifLuteal.dc.html",
+  "PartnerNotifPeriod.dc.html",
+  "Logos.dc.html"
+ ],
+ "pages": [],
+ "title": "Ripple"
+}
