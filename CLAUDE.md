@@ -14,6 +14,8 @@ A simple, private period tracker: a Svelte 5 and TypeScript web app, sent by a s
 
 ## Conventions
 
+- `design/` is an export of the design canvas (https://claude.ai/artifact/19khFcXXgdnrjDxTCzWT35). Do not edit it by hand: design on the canvas, then export again. `canvas.json` has the board layout and the notes under each screen. Screens `S` are the owner's app, `P` the partner's view.
+- Where the app and the canvas differ, `docs/design/DESIGN.md` says why.
 - Use the words in `GLOSSARY.md`. Look and copy rules are in `docs/design/DESIGN.md`.
 - Dates are `Day` numbers (`web/src/lib/day.ts`). Do not pass `Date` around.
 - Rules about cycles and periods go in `web/src/lib/` as plain functions with a test. Screens only show them. Both apps use these files, so keep them free of Svelte and the browser.
@@ -33,8 +35,9 @@ A simple, private period tracker: a Svelte 5 and TypeScript web app, sent by a s
 ## Rules
 
 - Before you finish a change, run `nix fmt` and `nix flake check`.
-- Commit only when asked.
-- Use Conventional Commits: `type(scope): summary`.
+- Commit or push only when asked.
+- Work on a branch and open a pull request. Keep history linear: rebase, no merge commits.
+- Use Conventional Commits: `type(scope): summary`, lowercase, no full stop. Describe the change, never the chat.
 - After a change, update the docs it touches. Leave other sections alone.
 
 ## Writing
@@ -48,7 +51,7 @@ For docs, comments, commit messages and replies:
 
 ### Issue tracker
 
-Issues live in GitHub Issues on awalvie/ripple (`gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on allcrumbs/ripple (`gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
