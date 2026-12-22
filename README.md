@@ -55,7 +55,7 @@ Dates are estimates. Ripple is not a contraceptive.
 You need [Nix](https://nixos.org/download/) with flakes.
 
 ```sh
-nix run github:allcrumbs/ripple   # http://127.0.0.1:8080
+nix run github:hjelpalabs/ripple   # http://127.0.0.1:8080
 ```
 
 To open it from other devices on your network, add `-- -addr 0.0.0.0:8080`.

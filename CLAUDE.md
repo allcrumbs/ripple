@@ -51,7 +51,7 @@ For docs, comments, commit messages and replies:
 
 ### Issue tracker
 
-Issues live in GitHub Issues on allcrumbs/ripple (`gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on hjelpalabs/ripple (`gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
